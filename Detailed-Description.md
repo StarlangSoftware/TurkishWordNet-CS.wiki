@@ -45,11 +45,11 @@ For instance, all the relations in a synset can be found with the following meth
 
 ## Synonym
 
-The literals inside the Synonym are found as index based with the following method.
+The literals inside the Synonym can be found as index based with the following method.
 
 	Literal GetLiteral(int index)
 
-For example, all the literals inside a synonym can be found as the following:
+For example, all the literals inside a synonym can be found with the following:
 
 	for (int i = 0; i < synonym.LiteralSize(); i++){
 		literal = synonym.GetLiteral(i);
